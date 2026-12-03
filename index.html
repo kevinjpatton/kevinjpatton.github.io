@@ -2,42 +2,103 @@
 layout: test
 title: Dr. Kevin Patton | Philosopher & Teacher
 ---
-<main class="page-section flex-grow flex flex-col justify-center pt-32 pb-20 md:pt-48 md:pb-32 px-6">
-    <div class="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12 w-full">
-        
-        <!-- Left Column: Text & CTAs -->
-        <div class="flex-1 space-y-6">
-            <div class="inline-flex items-center space-x-2 bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold">
-                <i class="ph-fill ph-medal text-lg"></i>
-                <span>Philosopher & Teacher</span>
-            </div>
-            
-            <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                Normativity, <span class="text-blue-600">Value Theory,</span> and More.
-            </h1>
-            
-            <p class="text-lg md:text-xl text-slate-600 leading-relaxed max-w-2xl">
-                Welcome, students and philosophers alike! I am an instructor of philosophy at the University of Nebraska - Omaha. I teach and write on a variety of philosophical issues.
-            </p>
-            
-            <div class="flex flex-wrap gap-4 pt-4">
-                <a href="/teaching" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-colors shadow-sm flex items-center gap-2">
-                    <i class="ph ph-book-open text-xl"></i>
-                    Student Materials
-                </a>
-                <a href="/research" class="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-6 py-3 rounded-lg font-medium transition-colors shadow-sm flex items-center gap-2">
-                    <i class="ph ph-file-text text-xl"></i>
-                    Explore Research
-                </a>
-            </div>
+<section class="wrap hero">
+    <div class="hero-text">
+        <p class="kicker">Philosopher &amp; Teacher · University of Nebraska Omaha</p>
+        <h1>Normativity, <span class="accent">value theory,</span> and more.</h1>
+        <p class="lede">Welcome, students and philosophers alike! I teach philosophy at the University of Nebraska Omaha and write on moral and epistemic luck, the nature of knowledge, and the ethics of artificial intelligence.</p>
+        <div class="btn-row">
+            <a class="btn btn-primary" href="#this-semester">Fall 2026 courses</a>
+            <a class="btn btn-secondary" href="#recent-work">Recent research</a>
         </div>
-        
-        <!-- Right Column: Visual Graphic -->
-        <div class="flex-1 w-full flex justify-center md:justify-end">
-            <div class="relative w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-white shadow-2xl bg-slate-200 flex items-center justify-center">
-                <img src="/Kevin_Infant.jpg" alt="Just a picture of me as a baby looking puzzled">
-            </div>
-        </div>
-        
     </div>
-</main>
+    <figure class="hero-photo">
+        <img src="/Kevin_Infant.jpg" alt="Kevin Patton as a baby, looking puzzled" width="320" height="320">
+    </figure>
+</section>
+
+<section class="section-band" id="this-semester">
+    <div class="wrap section">
+        <div class="section-head">
+            <h2>This semester · Fall 2026</h2>
+            <a class="link-strong" href="/teaching/">All courses →</a>
+        </div>
+        <div class="course-grid">
+            <article class="card course-card c2030">
+                <div class="bar"></div>
+                <div class="body">
+                    <p class="code">PHIL 2030</p>
+                    <h3>Introduction to Ethics</h3>
+                    <p class="desc">The core concepts and arguments that have shaped moral philosophy, taught from my free textbook.</p>
+                    <div class="links">
+                        <a class="primary" href="https://phil2030.kevinjpatton.com">Course site →</a>
+                        <a href="https://phil2030.kevinjpatton.com/syllabus/PHIL2030_Graphic_Syllabus_Fall2026MTWR.pdf">Syllabus</a>
+                        <a href="https://pressbooks.nebraska.edu/phil2030/">Textbook</a>
+                    </div>
+                </div>
+            </article>
+            <article class="card course-card c3230">
+                <div class="bar"></div>
+                <div class="body">
+                    <p class="code">PHIL 3230</p>
+                    <h3>The Philosophy of Video Games</h3>
+                    <p class="desc">Video games as a unique and evolving art form.</p>
+                    <div class="links">
+                        <a class="primary" href="https://phil3230.kevinjpatton.com">Course site →</a>
+                        <a href="https://phil3230.kevinjpatton.com/syllabus/PHIL3230_GraphicSyllabus_Fall2026.pdf">Syllabus</a>
+                    </div>
+                </div>
+            </article>
+            <aside class="hours-card" aria-label="Office hours">
+                <p class="eyebrow">Office hours</p>
+                <p class="when">Tuesdays &amp; Thursdays<br>2:30 – 3:30 PM</p>
+                <p class="where">Arts &amp; Sciences Hall, Room 205F, or by appointment.</p>
+                <a class="link-strong" href="mailto:kevinpatton@unomaha.edu">kevinpatton@unomaha.edu</a>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<section class="wrap section work" id="recent-work">
+    <div class="work-main">
+        <h2>Recent work</h2>
+        <article class="card pub">
+            <p class="eyebrow">Article · 2025</p>
+            <h3>We Need a Belmont Report for AI</h3>
+            <p class="cite"><em>AI &amp; Society</em> 41: 335–340</p>
+            <p class="abstract">The United States should proactively build a legal and ethical framework for artificial intelligence, modeled on the Belmont Report and the National Research Act, before future harms arrive.</p>
+            <a class="link-strong" href="https://doi.org/10.1007/s00146-025-02461-0">Read the article →</a>
+        </article>
+    </div>
+    <div class="work-side">
+        <h2>Recent talks</h2>
+        <ul class="rule-list">
+            <li>
+                <span class="title">“Epistemic Value Revisited”</span>
+                <span class="meta">University of Nebraska Omaha, 2025</span>
+            </li>
+            <li>
+                <span class="title">“Value, Meaning, and Machines”</span>
+                <span class="meta">Conference on Artificial Intelligence, 2025</span>
+            </li>
+        </ul>
+        <a class="link-strong" href="/research/">All research →</a>
+    </div>
+</section>
+
+<section class="dark-band">
+    <div class="wrap">
+        <div class="intro">
+            <p class="eyebrow">Podcasts</p>
+            <h2>Listen, then argue with the AI</h2>
+            <p>I turn course readings into conversational audio with Google's NotebookLM. We open class by discussing each episode and judging what the AI got right and wrong.</p>
+        </div>
+        <div class="list">
+            <a class="dark-link" href="/podcasts/#phil1010"><span>PHIL 1010 · The Meaning of Life</span><span aria-hidden="true">→</span></a>
+            <a class="dark-link" href="/podcasts/#phil2030"><span>PHIL 2030 · Introduction to Ethics</span><span aria-hidden="true">→</span></a>
+            <a class="dark-link" href="/podcasts/#phil3050"><span>PHIL 3050 · Ethical Theory</span><span aria-hidden="true">→</span></a>
+            <a class="dark-link" href="/podcasts/#phil3230"><span>PHIL 3230 · Philosophy of Video Games</span><span aria-hidden="true">→</span></a>
+            <a class="dark-link" href="/podcasts/#phil3700"><span>PHIL 3700 · Space, Time, and Reality</span><span aria-hidden="true">→</span></a>
+        </div>
+    </div>
+</section>

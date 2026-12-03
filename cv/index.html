@@ -2,46 +2,56 @@
 layout: test
 title: CV - Dr. Kevin Patton
 ---
-<main class="page-section flex-grow pt-32 pb-20 px-6">
-    <div class="max-w-4xl mx-auto page-content">
-        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-8">Curriculum Vitae</h1>
-        
-        <div class="flex flex-col md:flex-row gap-10">
-            <!-- Left Side: Photo & CV Download -->
-            <div class="md:w-1/3 shrink-0">
-                <div class="w-full aspect-square bg-slate-200 rounded-2xl flex items-center justify-center text-slate-400 mb-6 shadow-sm border border-slate-200">
-                   <img src="/cv/Kevin_jacket.jpg" alt="Just a photo of me as an infant wearing a red winter coat">
-                </div>
-                <a href="CV.pdf" class="w-full block text-center bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 px-4 py-2 rounded-lg font-medium transition-colors shadow-sm">
-                    <i class="ph ph-download-simple inline mr-2"></i> Download Full CV
-                </a>
+<div class="wrap">
+    <div class="page-head">
+        <h1>Curriculum vitae</h1>
+    </div>
+
+    <div class="cv">
+        <div class="cv-side">
+            <img src="/cv/Kevin_jacket.jpg" alt="Kevin Patton as a toddler in a red winter coat">
+            <a class="btn btn-secondary" href="/cv/CV.pdf">Download full CV (PDF)</a>
+        </div>
+
+        <div class="cv-main">
+            <div class="bio">
+                <p>I am a philosopher and educator with a passion for bringing complex theoretical concepts into practical, everyday focus. My academic journey began at the University of Nebraska Omaha, followed by doctoral studies at the University of Nebraska–Lincoln.</p>
+                <p>I now teach at the University of Nebraska Omaha, covering both our introductory courses and many of our upper-level undergraduate courses.</p>
             </div>
-            
-            <!-- Right Side: Biography & Details -->
-            <div class="md:w-2/3">
-                <p class="text-lg">I am a dedicated philosopher and educator with a passion for bringing complex theoretical concepts into practical, everyday focus. My academic journey began at the University of Nebraska at Omaha, followed by my doctoral studies at the University of Nebraska - Lincoln.</p><br>
-                
-                <p>Currently, I serve as an instructor at the University of Nebraska - Omaha. I teach both our introductory level courses, as well as many of our upper level undergraduate courses.</p>
 
-                <h2 class="text-2xl font-bold text-slate-900 mt-8 mb-4">Areas of Specialization</h2>
-                <div class="flex flex-wrap gap-2 mt-4">
-                    <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium border border-blue-100">Ethics</span>
-                    <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium border border-blue-100">Epistemology</span>
-                    <span class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium border border-blue-100">Metaphysics</span>
-                </div>
+            <section aria-labelledby="aos">
+                <h2 id="aos">Areas of specialization</h2>
+                <ul class="tags">
+                    <li>Ethics</li>
+                    <li>Epistemology</li>
+                    <li>Metaphysics</li>
+                </ul>
+            </section>
 
-                <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-6">Professional Background</h2>
-                <ul class="space-y-4 list-none pl-0">
-                    <li class="border-l-2 border-slate-200 pl-4 py-1">
-                        <div class="font-bold text-slate-900">Instructor of Philosophy</div>
-                        <div class="text-sm text-slate-500">University of Nebraska - Omaha | 2021 - Present</div>
+            <section aria-labelledby="positions">
+                <h2 id="positions">Positions</h2>
+                <ul class="rule-list">
+                    <li>
+                        <span class="title">Instructor of Philosophy</span>
+                        <span class="meta">University of Nebraska Omaha · 2021 – present</span>
                     </li>
-                    <li class="border-l-2 border-slate-200 pl-4 py-1">
-                        <div class="font-bold text-slate-900">Instructor of Philosophy</div>
-                        <div class="text-sm text-slate-500">Kansas State University | 2020</div>
+                    <li>
+                        <span class="title">Instructor of Philosophy</span>
+                        <span class="meta">Kansas State University · 2020</span>
                     </li>
                 </ul>
-            </div>
+            </section>
+
+            <section aria-labelledby="recent">
+                <h2 id="recent">Recent publication</h2>
+                <ul class="rule-list">
+                    <li>
+                        <span class="title">“We Need a Belmont Report for AI”</span>
+                        <span class="meta"><em>AI &amp; Society</em> 41: 335–340 (2025)</span>
+                        <a href="/research/">All research →</a>
+                    </li>
+                </ul>
+            </section>
         </div>
     </div>
-</main>
+</div>
